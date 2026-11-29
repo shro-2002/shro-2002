@@ -1,9 +1,8 @@
 """Profile copy for the artwork. Every figure here is checked against its repository."""
 
 NAME = "Shroddha Ghosh"
-ROLE = "Software Engineer · AI Systems & Agentic Applications"
-TAGLINE = ("Building reliable AI systems that use tools,", "enforce policies, and verify outcomes.")
-META = "GE VERNOVA  ·  BENGALURU  ·  B.TECH CSE 2024"
+ROLE = "Software Engineer"
+SPECIALTIES = ("AI Systems · Agentic AI", "LLM Evaluation · Backend Engineering")
 
 STAGES = [
     ("PROPOSE", "the model plans"),
@@ -19,7 +18,6 @@ PROJECTS = [
         "category": "PAYMENTS · INCIDENT INVESTIGATION", "status": "SANDBOX",
         "pitch": "Disproves its own explanations before money moves",
         "pitch_lines": ("Investigates refund spikes and tries to", "disprove its own explanations first."),
-        "hero_evidence": "Code re-tests each named cause",
         "shot": "projects/payops-investigation.jpg",
         "metrics": [
             # payops-sentinel/docs/EVALUATION.md: three separate experiments, so each label names its own.
@@ -42,7 +40,6 @@ PROJECTS = [
         "category": "AGENT COMMERCE · MCP", "status": "LIVE DEMO",
         "pitch": "Owner-approved rules, served to people and AI agents",
         "pitch_lines": ("Owner-approved rules, served to people", "and AI shopping agents over MCP."),
-        "hero_evidence": "Live MCP endpoint · signed quotes",
         "shot": "projects/agentdoor-rehearsal.jpg",
         "metrics": [
             ("Live", ("agentdoor.shop, MCP over", "Streamable HTTP, 3 tools")),
@@ -56,7 +53,6 @@ PROJECTS = [
         "category": "MULTI-AGENT · CHARGEBACKS", "status": "PROTOTYPE",
         "pitch": "Agents draft, code decides, a person signs large ones",
         "pitch_lines": ("Agents draft, code decides, and a", "person signs the large ones."),
-        "hero_evidence": "99 approval-gate attack tests",
         "shot": "projects/disputedesk-approval.jpg",
         "metrics": [
             ("349 tests", ("99 of them attacks on", "the approval gate")),
