@@ -17,42 +17,76 @@ While auditing SQL rewards, I found that AgentTune 1.1.5 rejected equivalent res
 
 ## Selected work
 
-### RewardShield · LLM evaluation research
+<h3><a href="https://github.com/shro-2002/rewardshield"><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/rewardshield-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/cards/rewardshield-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/rewardshield-dark.svg">
+  <img src="assets/cards/rewardshield-light.svg" width="100%" alt="RewardShield · LLM evaluation research">
+</picture></a></h3>
 
 Tests SQL reward quality for fine-tuning. The preregistered study scored 1,360 Tiny Aya rollouts against a rebuilt Spider suite. In an exploratory 200-reseed analysis, targeted four-database checks lowered false-accept share by **1.57 percentage points** versus random four-database checks on held-out schemas. Single-seed LoRA accuracy was **inconclusive** (−1.06 points, 95% CI spans zero).
 
 [Repository](https://github.com/shro-2002/rewardshield) · [Preregistration](https://github.com/shro-2002/rewardshield/blob/main/HYPOTHESES.md) · [Results and audit](https://github.com/shro-2002/rewardshield/blob/main/RESULTS.md)
 
-### PayOps Sentinel · PayPal sandbox
+<h3><a href="https://github.com/shro-2002/payops-sentinel"><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/payops-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/cards/payops-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/payops-dark.svg">
+  <img src="assets/cards/payops-light.svg" width="100%" alt="PayOps Sentinel · PayPal sandbox">
+</picture></a></h3>
 
 Investigates refund spikes. A read-only agent proposes drivers, the server retests them, and refunds require action-bound human approval. On 360 held-out synthetic runs, the deterministic checker cut false attribution from **26.9% to 2.8%** versus a share-of-excess baseline, with 9.3% wrongful abstention. Live-model evaluation ran seven cases per protocol.
 
 [Repository](https://github.com/shro-2002/payops-sentinel) · [Evaluation](https://github.com/shro-2002/payops-sentinel/blob/main/docs/EVALUATION.md) · [Security model](https://github.com/shro-2002/payops-sentinel/blob/main/docs/SECURITY_MODEL.md)
 
-### AgentDoor · Live MCP demo
+<h3><a href="https://github.com/shro-2002/agentdoor"><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/agentdoor-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/cards/agentdoor-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/agentdoor-dark.svg">
+  <img src="assets/cards/agentdoor-light.svg" width="100%" alt="AgentDoor · Live MCP demo">
+</picture></a></h3>
 
 Lets a bakery rehearse ordering rules for people and AI agents. Claude drafts policy for owner approval. Deterministic checkout uses Ed25519-signed quotes and atomic MySQL capacity reservations. The illustrative shop recorded **zero units oversold in 50 simulated orders** and accepts no payments.
 
 [Repository](https://github.com/shro-2002/agentdoor) · [Architecture](https://github.com/shro-2002/agentdoor/blob/main/planning/03_ARCHITECTURE.md) · [Live demo](https://agentdoor.shop)
 
-### Engineering Lab · Live portfolio monitoring
+<h3><a href="https://github.com/shro-2002/engineering-lab"><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/engineering-lab-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/cards/engineering-lab-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/engineering-lab-dark.svg">
+  <img src="assets/cards/engineering-lab-light.svg" width="100%" alt="Engineering Lab · Live portfolio monitoring">
+</picture></a></h3>
 
 Tracks CI, deployments, and dependency advisories across **17 public repositories**. Separate GitHub Actions jobs run regression tests for six allowlisted Python repos and write observations. Each daily run sends three HTTPS probes per eligible deployment from one runner region, about two seconds apart. Outages between runs can go unseen. Automated maintenance PRs are disabled.
 
 [Repository](https://github.com/shro-2002/engineering-lab) · [Dashboard](https://shro-2002.github.io/engineering-lab/) · [Daily observations](https://github.com/shro-2002/engineering-lab/tree/main/observations)
 
-### DisputeDesk · Mock payment gateway
+<h3><a href="https://github.com/shro-2002/disputedesk"><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/disputedesk-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/cards/disputedesk-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/disputedesk-dark.svg">
+  <img src="assets/cards/disputedesk-light.svg" width="100%" alt="DisputeDesk · Mock payment gateway">
+</picture></a></h3>
 
 Coordinates synthetic chargebacks in team chat. Code checks evidence eligibility and requires FinOps lead approval above the filing limit. The mock gateway verifies an HMAC audit chain and consumes single-use approvals. A documented run passed **349 tests**, including 99 gate cases. The chain trusts the HMAC key holder.
 
 [Repository](https://github.com/shro-2002/disputedesk) · [Claim audit](https://github.com/shro-2002/disputedesk/blob/main/docs/README_CLAIM_AUDIT.md) · [Approval tests](https://github.com/shro-2002/disputedesk/blob/main/tests/test_gate_attacks.py)
 
-## Engineering capabilities and stack
+## Technology stack
 
-- **Agentic systems** — MCP SDK over Streamable HTTP and the Claude API. Typed tool calls, read-only investigation, and explicit authorization for actions.
-- **Evaluation and reproducibility** — TRL and PEFT for LoRA fine-tuning. Preregistered hypotheses, held-out comparisons, bootstrap intervals, and replayable evidence. I report abstentions, sensitivity to seeds, and inconclusive results.
-- **Backend reliability and security** — Python with FastAPI, TypeScript with Express, PostgreSQL, and MySQL. Transactions, idempotent execution, signed quotes, and tests for replay, authorization, and concurrent writes.
-- **Testing and operations** — pytest and Vitest suites, with GitHub Actions for CI and scheduled checks.
+| Capability | Technologies |
+| :--- | :--- |
+| **AI/ML** | <img src="assets/icons/pytorch.svg" width="22" height="22" align="absmiddle" alt=""> PyTorch &nbsp; <img src="assets/icons/numpy.svg" width="22" height="22" align="absmiddle" alt=""> NumPy |
+| **Backend** | <img src="assets/icons/python.svg" width="22" height="22" align="absmiddle" alt=""> Python &nbsp; <img src="assets/icons/fastapi.svg" width="22" height="22" align="absmiddle" alt=""> FastAPI |
+| **Data engineering** | <img src="assets/icons/postgresql.svg" width="22" height="22" align="absmiddle" alt=""> PostgreSQL &nbsp; <img src="assets/icons/mysql.svg" width="22" height="22" align="absmiddle" alt=""> MySQL |
+| **Infrastructure** | <img src="assets/icons/docker.svg" width="22" height="22" align="absmiddle" alt=""> Docker &nbsp; <img src="assets/icons/githubactions.svg" width="22" height="22" align="absmiddle" alt=""> GitHub Actions |
+| **Frontend** | <img src="assets/icons/react.svg" width="22" height="22" align="absmiddle" alt=""> React &nbsp; <img src="assets/icons/typescript.svg" width="22" height="22" align="absmiddle" alt=""> TypeScript |
+
+## Engineering highlights
+
+- **Evaluation** — preregistered comparisons, held-out schemas, and bootstrap intervals for LoRA experiments with TRL and PEFT.
+- **Authorization** — read-only investigation tools, action-bound approvals, and single-use execution records.
+- **Reliability** — database constraints and concurrency tests cover retries, replayed approvals, and competing orders.
 
 ## Supporting work
 
@@ -90,4 +124,4 @@ The chart covers Oct 4 – Nov 28, 2026 only; those weeks hold 404 of my 406 pub
 
 ## Contact
 
-[Portfolio](https://shroddha-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shroddha-ghosh-90b332232/)
+<a href="https://shroddha-portfolio.vercel.app"><img src="assets/icons/portfolio.svg" width="20" height="20" align="absmiddle" alt=""> Portfolio</a> &nbsp; <a href="https://www.linkedin.com/in/shroddha-ghosh-90b332232/"><img src="assets/icons/linkedin.svg" width="20" height="20" align="absmiddle" alt=""> LinkedIn</a>
