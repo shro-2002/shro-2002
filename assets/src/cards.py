@@ -20,7 +20,8 @@ def interval_plot(x, y, w, h, c):
         f'<path d="M{left} {mid} H{right} M{left} {mid - 6} v12 M{right} {mid - 6} v12" '
         f'stroke="{c["cyan"]}" stroke-width="3"/>',
         f'<circle cx="{position(-1.06)}" cy="{mid}" r="6" fill="{c["cyan"]}"/>',
-        text(x + w / 2, y + h - 2, "95% CI", 18, c["text"], MONO, anchor="middle"),
+        text(zero + 5, y + 13, "0", 18, c["muted"]),
+        text(x + w / 2, y + h - 2, "95% CI" if w < 160 else "LoRA accuracy difference · 95% CI", 18, c["text"], MONO, anchor="middle"),
     ])
 
 

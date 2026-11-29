@@ -74,13 +74,12 @@ Coordinates synthetic chargebacks in team chat. Code checks evidence eligibility
 
 ## Technology stack
 
-| Capability | Technologies |
-| :--- | :--- |
-| **AI/ML** | <img src="assets/icons/pytorch.svg" width="22" height="22" align="absmiddle" alt=""> PyTorch &nbsp; <img src="assets/icons/numpy.svg" width="22" height="22" align="absmiddle" alt=""> NumPy |
-| **Backend** | <img src="assets/icons/python.svg" width="22" height="22" align="absmiddle" alt=""> Python &nbsp; <img src="assets/icons/fastapi.svg" width="22" height="22" align="absmiddle" alt=""> FastAPI |
-| **Data engineering** | <img src="assets/icons/postgresql.svg" width="22" height="22" align="absmiddle" alt=""> PostgreSQL &nbsp; <img src="assets/icons/mysql.svg" width="22" height="22" align="absmiddle" alt=""> MySQL |
-| **Infrastructure** | <img src="assets/icons/docker.svg" width="22" height="22" align="absmiddle" alt=""> Docker &nbsp; <img src="assets/icons/githubactions.svg" width="22" height="22" align="absmiddle" alt=""> GitHub Actions |
-| **Frontend** | <img src="assets/icons/react.svg" width="22" height="22" align="absmiddle" alt=""> React &nbsp; <img src="assets/icons/typescript.svg" width="22" height="22" align="absmiddle" alt=""> TypeScript |
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="AI/ML: PyTorch and NumPy. Backend: Python and FastAPI. Data engineering: PostgreSQL and MySQL. Infrastructure: Docker and GitHub Actions. Frontend: React and TypeScript.">
+</picture>
 
 ## Engineering highlights
 

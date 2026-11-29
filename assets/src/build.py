@@ -10,6 +10,7 @@ from content import PROJECTS
 from covers import cover_desktop, cover_mobile, research_desktop, research_mobile
 from hero import hero_desktop, hero_mobile, shortcut
 from kit import ASSETS, THEMES
+from stack import technology_panel
 
 
 def main():
@@ -20,6 +21,8 @@ def main():
         (ASSETS / f"shortcuts/{p['slug']}.svg").write_text(shortcut(p))
     for theme, c in THEMES.items():
         outputs = {
+            f"stack-{theme}.svg": technology_panel(c, False),
+            f"stack-mobile-{theme}.svg": technology_panel(c, True),
             f"hero-{theme}.svg": hero_desktop(c),
             f"hero-mobile-{theme}.svg": hero_mobile(c),
             f"covers/rewardshield-{theme}.svg": research_desktop(c),
