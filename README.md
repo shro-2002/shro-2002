@@ -7,7 +7,7 @@
 
 I build tool-using AI systems and the backend controls that make their actions auditable. My portfolio focuses on payments and commerce, where a proposed refund, dispute filing, or order needs verifiable evidence and explicit authorization. At GE Vernova, I work on Python and SQL backend services and data pipelines as a Software Engineering Specialist.
 
-[Selected work](#selected-work) · [Portfolio](https://shroddha-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shroddha-ghosh-90b332232/)
+[Selected work](#selected-work) · [Contact](#contact)
 
 ## Merged upstream in AgentTune
 
@@ -37,7 +37,7 @@ Lets a bakery rehearse ordering rules for people and AI agents. Claude drafts po
 
 ### Engineering Lab · Live portfolio monitoring
 
-Monitors CI, deployments, and dependency advisories across **17 public repositories**, running regression tests for six allowlisted Python repos. Scheduled GitHub Actions isolate test jobs from the writer that records daily observations and trends. Deployment checks sample reachability three times daily from one region. Automated maintenance PRs are disabled.
+Tracks CI, deployments, and dependency advisories across **17 public repositories**. Separate GitHub Actions jobs run regression tests for six allowlisted Python repos and write observations. Each daily run sends three HTTPS probes per eligible deployment from one runner region, about two seconds apart. Outages between runs can go unseen. Automated maintenance PRs are disabled.
 
 [Repository](https://github.com/shro-2002/engineering-lab) · [Dashboard](https://shro-2002.github.io/engineering-lab/) · [Daily observations](https://github.com/shro-2002/engineering-lab/tree/main/observations)
 
@@ -47,16 +47,17 @@ Coordinates synthetic chargebacks in team chat. Code checks evidence eligibility
 
 [Repository](https://github.com/shro-2002/disputedesk) · [Claim audit](https://github.com/shro-2002/disputedesk/blob/main/docs/README_CLAIM_AUDIT.md) · [Approval tests](https://github.com/shro-2002/disputedesk/blob/main/tests/test_gate_attacks.py)
 
-## Engineering capabilities
+## Engineering capabilities and stack
 
-- **Agentic systems** — typed tool calls, MCP over Streamable HTTP, read-only investigation, and explicit authority for actions.
-- **Evaluation and reproducibility** — preregistered hypotheses, held-out scenarios, baseline comparisons, bootstrap intervals, and replayable evidence. I report where a verifier abstains, a result depends on a seed, or a comparison is inconclusive.
-- **Backend reliability and security** — Python and TypeScript APIs, SQL transactions, idempotent execution, signed quotes, and tests for replay, authorization, and concurrent writes.
+- **Agentic systems** — MCP SDK over Streamable HTTP and the Claude API. Typed tool calls, read-only investigation, and explicit authorization for actions.
+- **Evaluation and reproducibility** — TRL and PEFT for LoRA fine-tuning. Preregistered hypotheses, held-out comparisons, bootstrap intervals, and replayable evidence. I report abstentions, sensitivity to seeds, and inconclusive results.
+- **Backend reliability and security** — Python with FastAPI, TypeScript with Express, PostgreSQL, and MySQL. Transactions, idempotent execution, signed quotes, and tests for replay, authorization, and concurrent writes.
+- **Testing and operations** — pytest and Vitest suites, with GitHub Actions for CI and scheduled checks.
 
 ## Supporting work
 
-- **Evidence and evaluation** — [Half-Life](https://github.com/shro-2002/halflife) prioritizes claims for rechecking. Its decay model showed no measurable lift. [AuditGlimmer](https://github.com/shro-2002/auditglimmer) matches inspection photos to collateral records. Serial extraction reached 11/16, below target, and one disputed reading passed its historical safety gate. [Metric Mirage](https://github.com/shro-2002/metric-mirage) isolates shifts in group mix.
-- **Decision support and controls** — MSME payment evidence ([AcceptGuard](https://github.com/shro-2002/acceptguard)), sandbox refund authorization ([Countersign](https://github.com/shro-2002/countersign)), care handoffs ([KinSync](https://github.com/shro-2002/KinSync)), and heat-risk planning ([AmanShift](https://github.com/shro-2002/amanshift)).
+- **Evidence and evaluation** — [Half-Life](https://github.com/shro-2002/halflife) ranks claims for rechecking, with no measurable lift from decay-based ranking. [AuditGlimmer](https://github.com/shro-2002/auditglimmer) extracts evidence from collateral photos. In its historical study, it read 11/16 serials correctly, below target, and auto-verified one disputed reading. [Metric Mirage](https://github.com/shro-2002/metric-mirage) separates group-mix effects.
+- **Decision support and controls** — [AcceptGuard](https://github.com/shro-2002/acceptguard) reviews MSME payment deadlines (synthetic evaluation), [Countersign](https://github.com/shro-2002/countersign) checks refund authorization (PayPal sandbox), [KinSync](https://github.com/shro-2002/KinSync) handles care handoffs (simulated Alexa+), and [AmanShift](https://github.com/shro-2002/amanshift) supports heat-risk planning.
 
 ## Current focus
 
@@ -86,3 +87,7 @@ The chart covers Oct 4 – Nov 28, 2026 only; those weeks hold 404 of my 406 pub
 <!-- activity:end -->
 
 </details>
+
+## Contact
+
+[Portfolio](https://shroddha-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shroddha-ghosh-90b332232/)
