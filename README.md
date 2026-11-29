@@ -28,7 +28,7 @@ Tests SQL reward quality for fine-tuning. The preregistered study scored 1,360 T
 
 [Repository](https://github.com/shro-2002/rewardshield) · [Preregistration](https://github.com/shro-2002/rewardshield/blob/main/HYPOTHESES.md) · [Results and audit](https://github.com/shro-2002/rewardshield/blob/main/RESULTS.md)
 
-[![rewardshield stars](https://img.shields.io/github/stars/shro-2002/rewardshield?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/rewardshield/stargazers) [![rewardshield forks](https://img.shields.io/github/forks/shro-2002/rewardshield?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/rewardshield/forks)
+[![rewardshield stars](https://img.shields.io/github/stars/shro-2002/rewardshield?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/rewardshield) [![rewardshield forks](https://img.shields.io/github/forks/shro-2002/rewardshield?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/rewardshield/forks)
 
 <h3><a href="https://github.com/shro-2002/payops-sentinel"><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/payops-mobile-dark.svg">
@@ -41,7 +41,7 @@ Investigates refund spikes. A read-only agent proposes drivers, the server retes
 
 [Repository](https://github.com/shro-2002/payops-sentinel) · [Evaluation](https://github.com/shro-2002/payops-sentinel/blob/main/docs/EVALUATION.md) · [Security model](https://github.com/shro-2002/payops-sentinel/blob/main/docs/SECURITY_MODEL.md) · <a href="https://youtu.be/5SXoGS8ZJnE"><img src="assets/icons/youtube.svg" width="18" height="18" align="absmiddle" alt=""> Demo video</a>
 
-[![payops-sentinel stars](https://img.shields.io/github/stars/shro-2002/payops-sentinel?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/payops-sentinel/stargazers) [![payops-sentinel forks](https://img.shields.io/github/forks/shro-2002/payops-sentinel?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/payops-sentinel/forks)
+[![payops-sentinel stars](https://img.shields.io/github/stars/shro-2002/payops-sentinel?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/payops-sentinel) [![payops-sentinel forks](https://img.shields.io/github/forks/shro-2002/payops-sentinel?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/payops-sentinel/forks)
 
 <h3><a href="https://github.com/shro-2002/agentdoor"><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/agentdoor-mobile-dark.svg">
@@ -54,7 +54,7 @@ Lets a bakery rehearse ordering rules for people and AI agents. Claude drafts po
 
 [Repository](https://github.com/shro-2002/agentdoor) · [Architecture](https://github.com/shro-2002/agentdoor/blob/main/planning/03_ARCHITECTURE.md) · [Live demo](https://agentdoor.shop) · <a href="https://youtu.be/ES2aL0BVhkI"><img src="assets/icons/youtube.svg" width="18" height="18" align="absmiddle" alt=""> Demo video</a>
 
-[![agentdoor stars](https://img.shields.io/github/stars/shro-2002/agentdoor?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/agentdoor/stargazers) [![agentdoor forks](https://img.shields.io/github/forks/shro-2002/agentdoor?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/agentdoor/forks)
+[![agentdoor stars](https://img.shields.io/github/stars/shro-2002/agentdoor?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/agentdoor) [![agentdoor forks](https://img.shields.io/github/forks/shro-2002/agentdoor?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/agentdoor/forks)
 
 <h3><a href="https://github.com/shro-2002/engineering-lab"><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/engineering-lab-mobile-dark.svg">
@@ -67,7 +67,7 @@ Tracks CI, deployments, and dependency advisories across **17 public repositorie
 
 [Repository](https://github.com/shro-2002/engineering-lab) · [Dashboard](https://shro-2002.github.io/engineering-lab/) · [Daily observations](https://github.com/shro-2002/engineering-lab/tree/main/observations)
 
-[![engineering-lab stars](https://img.shields.io/github/stars/shro-2002/engineering-lab?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/engineering-lab/stargazers) [![engineering-lab forks](https://img.shields.io/github/forks/shro-2002/engineering-lab?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/engineering-lab/forks)
+[![engineering-lab stars](https://img.shields.io/github/stars/shro-2002/engineering-lab?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/engineering-lab) [![engineering-lab forks](https://img.shields.io/github/forks/shro-2002/engineering-lab?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/engineering-lab/forks)
 
 <h3><a href="https://github.com/shro-2002/disputedesk"><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/disputedesk-mobile-dark.svg">
@@ -80,7 +80,7 @@ Coordinates synthetic chargebacks in team chat. Code checks evidence eligibility
 
 [Repository](https://github.com/shro-2002/disputedesk) · [Claim audit](https://github.com/shro-2002/disputedesk/blob/main/docs/README_CLAIM_AUDIT.md) · [Approval tests](https://github.com/shro-2002/disputedesk/blob/main/tests/test_gate_attacks.py) · <a href="https://youtu.be/A_EF8L1ivME"><img src="assets/icons/youtube.svg" width="18" height="18" align="absmiddle" alt=""> Demo video</a>
 
-[![disputedesk stars](https://img.shields.io/github/stars/shro-2002/disputedesk?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/disputedesk/stargazers) [![disputedesk forks](https://img.shields.io/github/forks/shro-2002/disputedesk?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/disputedesk/forks)
+[![disputedesk stars](https://img.shields.io/github/stars/shro-2002/disputedesk?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/disputedesk) [![disputedesk forks](https://img.shields.io/github/forks/shro-2002/disputedesk?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/disputedesk/forks)
 
 ## Technology stack
 
@@ -110,6 +110,8 @@ I use AI coding assistants for much of the portfolio implementation. I own the s
 
 ## Engineering activity
 
+GitHub attributes Engineering Lab’s scheduled observation commits to my account. The activity feed and calendar include those automated updates.
+
 <!-- activity:start -->
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-mobile-dark.svg">
@@ -137,7 +139,7 @@ The chart covers Oct 4 – Nov 28, 2026 only; those weeks hold 404 of my 406 pub
   <img src="assets/stats/profile-light.svg" width="100%" alt="Public repositories, followers, total stars, contributions, calendar streaks, top languages and daily contribution graph. Open the linked statistics graphic for values.">
 </picture>
 
-¹ Contributions cover the 365 days shown. Streaks count consecutive active calendar days since account creation, allowing today to finish. GitHub includes account-attributed automation. Stars cover owned public repositories. Language shares measure code bytes in owned public non-forks. [Statistics graphic](assets/stats/profile-light.svg) · [Daily refresh](.github/workflows/profile-statistics.yml)
+¹ Contributions cover the 365 days shown. Streaks count consecutive active calendar days since account creation, allowing today to finish. Stars cover owned public repositories. Language shares measure code bytes in owned public non-forks. [Statistics graphic](assets/stats/profile-light.svg) · [Daily refresh](.github/workflows/profile-statistics.yml)
 
 ### Contribution snake
 
