@@ -9,12 +9,12 @@ GROUPS = [
     ("Backend", [("python", "Python"), ("fastapi", "FastAPI")]),
     ("Data engineering", [("postgresql", "PostgreSQL"), ("mysql", "MySQL")]),
     ("Infrastructure", [("docker", "Docker"), ("githubactions", "GitHub Actions")]),
-    ("Frontend", [("react", "React"), ("typescript", "TypeScript")]),
+    ("AI tools", [("githubcopilot", "GitHub Copilot"), ("claude-cli", "Claude CLI"), ("claudecode", "Claude Code")]),
 ]
 
 
 def technology_panel(c, mobile):
-    w, h = (400, 390) if mobile else (840, 130)
+    w, h = (400, 425) if mobile else (840, 144)
     defs, field = backdrop(w, h, c)
     body = [field]
     for i, (group, tools) in enumerate(GROUPS):
@@ -24,8 +24,8 @@ def technology_panel(c, mobile):
             line = f"M14 {y} h372" if mobile else f"M{x - 7} 12 v106"
             body.append(f'<path d="{line}" stroke="{c["border"]}"/>')
         for j, (slug, name) in enumerate(tools):
-            left = x + (178 * j if mobile else 0)
-            top = y + 35 if mobile else 40 + 41 * j
+            left = x + (178 * (j % 2) if mobile else 0)
+            top = y + 35 + 36 * (j // 2) if mobile else 38 + 34 * j
             size = 30 if mobile else 25
             logo = b64encode((ASSETS / "icons" / f"{slug}.svg").read_bytes()).decode("ascii")
             body.append(f'<image x="{left}" y="{top}" width="{size}" height="{size}" '

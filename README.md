@@ -28,6 +28,8 @@ Tests SQL reward quality for fine-tuning. The preregistered study scored 1,360 T
 
 [Repository](https://github.com/shro-2002/rewardshield) · [Preregistration](https://github.com/shro-2002/rewardshield/blob/main/HYPOTHESES.md) · [Results and audit](https://github.com/shro-2002/rewardshield/blob/main/RESULTS.md)
 
+[![rewardshield stars](https://img.shields.io/github/stars/shro-2002/rewardshield?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/rewardshield/stargazers) [![rewardshield forks](https://img.shields.io/github/forks/shro-2002/rewardshield?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/rewardshield/forks)
+
 <h3><a href="https://github.com/shro-2002/payops-sentinel"><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/payops-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/cards/payops-mobile-light.svg">
@@ -37,7 +39,9 @@ Tests SQL reward quality for fine-tuning. The preregistered study scored 1,360 T
 
 Investigates refund spikes. A read-only agent proposes drivers, the server retests them, and refunds require action-bound human approval. On 360 held-out synthetic runs, the deterministic checker cut false attribution from **26.9% to 2.8%** versus a share-of-excess baseline, with 9.3% wrongful abstention. Live-model evaluation ran seven cases per protocol.
 
-[Repository](https://github.com/shro-2002/payops-sentinel) · [Evaluation](https://github.com/shro-2002/payops-sentinel/blob/main/docs/EVALUATION.md) · [Security model](https://github.com/shro-2002/payops-sentinel/blob/main/docs/SECURITY_MODEL.md)
+[Repository](https://github.com/shro-2002/payops-sentinel) · [Evaluation](https://github.com/shro-2002/payops-sentinel/blob/main/docs/EVALUATION.md) · [Security model](https://github.com/shro-2002/payops-sentinel/blob/main/docs/SECURITY_MODEL.md) · <a href="https://youtu.be/5SXoGS8ZJnE"><img src="assets/icons/youtube.svg" width="18" height="18" align="absmiddle" alt=""> Demo video</a>
+
+[![payops-sentinel stars](https://img.shields.io/github/stars/shro-2002/payops-sentinel?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/payops-sentinel/stargazers) [![payops-sentinel forks](https://img.shields.io/github/forks/shro-2002/payops-sentinel?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/payops-sentinel/forks)
 
 <h3><a href="https://github.com/shro-2002/agentdoor"><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/agentdoor-mobile-dark.svg">
@@ -48,7 +52,9 @@ Investigates refund spikes. A read-only agent proposes drivers, the server retes
 
 Lets a bakery rehearse ordering rules for people and AI agents. Claude drafts policy for owner approval. Deterministic checkout uses Ed25519-signed quotes and atomic MySQL capacity reservations. The illustrative shop recorded **zero units oversold in 50 simulated orders** and accepts no payments.
 
-[Repository](https://github.com/shro-2002/agentdoor) · [Architecture](https://github.com/shro-2002/agentdoor/blob/main/planning/03_ARCHITECTURE.md) · [Live demo](https://agentdoor.shop)
+[Repository](https://github.com/shro-2002/agentdoor) · [Architecture](https://github.com/shro-2002/agentdoor/blob/main/planning/03_ARCHITECTURE.md) · [Live demo](https://agentdoor.shop) · <a href="https://youtu.be/ES2aL0BVhkI"><img src="assets/icons/youtube.svg" width="18" height="18" align="absmiddle" alt=""> Demo video</a>
+
+[![agentdoor stars](https://img.shields.io/github/stars/shro-2002/agentdoor?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/agentdoor/stargazers) [![agentdoor forks](https://img.shields.io/github/forks/shro-2002/agentdoor?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/agentdoor/forks)
 
 <h3><a href="https://github.com/shro-2002/engineering-lab"><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/engineering-lab-mobile-dark.svg">
@@ -61,6 +67,8 @@ Tracks CI, deployments, and dependency advisories across **17 public repositorie
 
 [Repository](https://github.com/shro-2002/engineering-lab) · [Dashboard](https://shro-2002.github.io/engineering-lab/) · [Daily observations](https://github.com/shro-2002/engineering-lab/tree/main/observations)
 
+[![engineering-lab stars](https://img.shields.io/github/stars/shro-2002/engineering-lab?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/engineering-lab/stargazers) [![engineering-lab forks](https://img.shields.io/github/forks/shro-2002/engineering-lab?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/engineering-lab/forks)
+
 <h3><a href="https://github.com/shro-2002/disputedesk"><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/cards/disputedesk-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/cards/disputedesk-mobile-light.svg">
@@ -70,7 +78,9 @@ Tracks CI, deployments, and dependency advisories across **17 public repositorie
 
 Coordinates synthetic chargebacks in team chat. Code checks evidence eligibility and requires FinOps lead approval above the filing limit. The mock gateway verifies an HMAC audit chain and consumes single-use approvals. A documented run passed **349 tests**, including 99 gate cases. The chain trusts the HMAC key holder.
 
-[Repository](https://github.com/shro-2002/disputedesk) · [Claim audit](https://github.com/shro-2002/disputedesk/blob/main/docs/README_CLAIM_AUDIT.md) · [Approval tests](https://github.com/shro-2002/disputedesk/blob/main/tests/test_gate_attacks.py)
+[Repository](https://github.com/shro-2002/disputedesk) · [Claim audit](https://github.com/shro-2002/disputedesk/blob/main/docs/README_CLAIM_AUDIT.md) · [Approval tests](https://github.com/shro-2002/disputedesk/blob/main/tests/test_gate_attacks.py) · <a href="https://youtu.be/A_EF8L1ivME"><img src="assets/icons/youtube.svg" width="18" height="18" align="absmiddle" alt=""> Demo video</a>
+
+[![disputedesk stars](https://img.shields.io/github/stars/shro-2002/disputedesk?style=flat&label=stars&color=365b68)](https://github.com/shro-2002/disputedesk/stargazers) [![disputedesk forks](https://img.shields.io/github/forks/shro-2002/disputedesk?style=flat&label=forks&color=365b68)](https://github.com/shro-2002/disputedesk/forks)
 
 ## Technology stack
 
@@ -78,7 +88,7 @@ Coordinates synthetic chargebacks in team chat. Code checks evidence eligibility
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/stack-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="AI/ML: PyTorch and NumPy. Backend: Python and FastAPI. Data engineering: PostgreSQL and MySQL. Infrastructure: Docker and GitHub Actions. Frontend: React and TypeScript.">
+  <img src="assets/stack-light.svg" width="100%" alt="AI/ML: PyTorch and NumPy. Backend: Python and FastAPI. Data engineering: PostgreSQL and MySQL. Infrastructure: Docker and GitHub Actions. AI tools: GitHub Copilot, Claude CLI, and Claude Code.">
 </picture>
 
 ## Engineering highlights
@@ -89,7 +99,7 @@ Coordinates synthetic chargebacks in team chat. Code checks evidence eligibility
 
 ## Supporting work
 
-- **Evidence and evaluation** — [Half-Life](https://github.com/shro-2002/halflife) ranks claims for rechecking, with no measurable lift from decay-based ranking. [AuditGlimmer](https://github.com/shro-2002/auditglimmer) extracts evidence from collateral photos. In its historical study, it read 11/16 serials correctly, below target, and auto-verified one disputed reading. [Metric Mirage](https://github.com/shro-2002/metric-mirage) separates group-mix effects.
+- **Evidence and evaluation** — [Half-Life](https://github.com/shro-2002/halflife) ranks claims for rechecking, with no measurable lift from decay-based ranking. <a href="https://youtu.be/0BJx83UlPSU"><img src="assets/icons/youtube.svg" width="18" height="18" align="absmiddle" alt=""> Half-Life demo</a>. [AuditGlimmer](https://github.com/shro-2002/auditglimmer) extracts evidence from collateral photos. In its historical study, it read 11/16 serials correctly, below target, and auto-verified one disputed reading. <a href="https://youtu.be/xvGoop1LOUE"><img src="assets/icons/youtube.svg" width="18" height="18" align="absmiddle" alt=""> AuditGlimmer demo</a>. [Metric Mirage](https://github.com/shro-2002/metric-mirage) separates group-mix effects.
 - **Decision support and controls** — [AcceptGuard](https://github.com/shro-2002/acceptguard) reviews MSME payment deadlines (synthetic evaluation), [Countersign](https://github.com/shro-2002/countersign) checks refund authorization (PayPal sandbox), [KinSync](https://github.com/shro-2002/KinSync) handles care handoffs (simulated Alexa+), and [AmanShift](https://github.com/shro-2002/amanshift) supports heat-risk planning.
 
 ## Current focus
@@ -98,8 +108,7 @@ I’m focused on testing agent workflows where evidence is incomplete or permiss
 
 I use AI coding assistants for much of the portfolio implementation. I own the scope, architecture, code review, evaluations, and release decisions.
 
-<details>
-<summary>Generated GitHub activity</summary>
+## Engineering activity
 
 <!-- activity:start -->
 <picture>
@@ -119,8 +128,28 @@ I use AI coding assistants for much of the portfolio implementation. I own the s
 The chart covers Oct 4 – Nov 28, 2026 only; those weeks hold 404 of my 406 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-11-29.
 <!-- activity:end -->
 
-</details>
+## GitHub statistics
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats/profile-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/stats/profile-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/profile-dark.svg">
+  <img src="assets/stats/profile-light.svg" width="100%" alt="Public repositories, followers, total stars, contributions, calendar streaks, top languages and daily contribution graph. Open the linked statistics graphic for values.">
+</picture>
+
+¹ Contributions cover the 365 days shown. Streaks count consecutive active calendar days since account creation, allowing today to finish. GitHub includes account-attributed automation. Stars cover owned public repositories. Language shares measure code bytes in owned public non-forks. [Statistics graphic](assets/stats/profile-light.svg) · [Daily refresh](.github/workflows/profile-statistics.yml)
+
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shro-2002/shro-2002/contribution-snake/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/shro-2002/shro-2002/contribution-snake/snake-light.svg" width="100%" alt="Animated snake tracing the GitHub contribution calendar">
+</picture>
+
+![Approximate profile views](https://komarev.com/ghpvc/?username=shro-2002&label=Approximate+profile+views&color=365b68&style=flat)
+
+The counter estimates profile views from image loads. Repeat loads and caching affect the count.
 
 ## Contact
 
-<a href="https://shroddha-portfolio.vercel.app"><img src="assets/icons/portfolio.svg" width="20" height="20" align="absmiddle" alt=""> Portfolio</a> &nbsp; <a href="https://www.linkedin.com/in/shroddha-ghosh-90b332232/"><img src="assets/icons/linkedin.svg" width="20" height="20" align="absmiddle" alt=""> LinkedIn</a>
+<a href="https://shroddha-portfolio.vercel.app"><img src="assets/icons/portfolio.svg" width="20" height="20" align="absmiddle" alt=""> Portfolio</a> &nbsp; <a href="https://www.linkedin.com/in/shroddha-ghosh-90b332232/"><img src="assets/icons/linkedin.svg" width="20" height="20" align="absmiddle" alt=""> LinkedIn</a> &nbsp; <a href="https://www.youtube.com/@ShroBuilds"><img src="assets/icons/youtube.svg" width="18" height="18" align="absmiddle" alt=""> YouTube</a> &nbsp; <a href="https://huggingface.co/shro-2002"><img src="assets/icons/huggingface.svg" width="18" height="18" align="absmiddle" alt=""> Hugging Face</a> &nbsp; <a href="https://x.com/shrobuilds"><img src="assets/icons/x.svg" width="18" height="18" align="absmiddle" alt=""> X</a>
