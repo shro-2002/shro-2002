@@ -2,10 +2,6 @@
  "calendar": {
   "days": [
    {
-    "date": "2026-09-08",
-    "count": 0
-   },
-   {
     "date": "2026-09-09",
     "count": 0
    },
@@ -327,18 +323,22 @@
    },
    {
     "date": "2026-11-28",
-    "count": 5
+    "count": 67
    },
    {
     "date": "2026-11-29",
-    "count": 3
+    "count": 59
    },
    {
     "date": "2026-11-30",
-    "count": 0
+    "count": 51
+   },
+   {
+    "date": "2026-12-01",
+    "count": 2
    }
   ],
-  "total": 409
+  "total": 580
  },
  "prs": [
   {
@@ -414,11 +414,18 @@
    "url": "https://github.com/Lexsi-Labs/AgentTune/pull/21"
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-12-01",
    "kind": "Commit",
    "repo": "shro-2002/engineering-lab",
-   "title": "data(observations): daily measurements 2026-11-30",
-   "url": "https://github.com/shro-2002/engineering-lab/commit/702d999b5aa14a9a1b0d88117fa4ccac986f97de"
+   "title": "fix(observations): key daily observations by UTC day",
+   "url": "https://github.com/shro-2002/engineering-lab/commit/d9c5a2d1260e949a9db1e5c540b77705ab45aeed"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "Commit",
+   "repo": "shro-2002/contextproof-agent",
+   "title": "test(trap): first blind Trap Pack run, trap-run-1 [WP-23]",
+   "url": "https://github.com/shro-2002/contextproof-agent/commit/f96615f16ae483a1acfacd02c33ef5cbcb3d3c6b"
   },
   {
    "date": "2026-11-21",
@@ -426,14 +433,7 @@
    "repo": "shro-2002/acceptguard",
    "title": "fix(verify): drop the quoted-region exemption from the medium check",
    "url": "https://github.com/shro-2002/acceptguard/commit/e93e4f5c122c43559cdad5f33d240d9a8681ea51"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "Commit",
-   "repo": "shro-2002/agentdoor",
-   "title": "fix: release hardening from the final submission audit",
-   "url": "https://github.com/shro-2002/agentdoor/commit/7c4797fa1d256290d608bf00a352d3b32890a4b9"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }

@@ -117,17 +117,17 @@ GitHub attributes Engineering Lab’s scheduled observation commits to my accoun
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/activity/activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/activity-dark.svg">
-  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 4 – Nov 28, 2026 (Oct 4: 0, Oct 11: 10, Oct 18: 56, Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 50). These weeks hold 404 of the 409 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-11-30." src="assets/activity/activity-light.svg" width="100%">
+  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 4 – Nov 28, 2026 (Oct 4: 0, Oct 11: 10, Oct 18: 56, Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112). These weeks hold 466 of the 580 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-12-01." src="assets/activity/activity-light.svg" width="100%">
 </picture>
 
 **Recently shipping**
 
 - **2026-11-15 · Upstream PR merged** · [Lexsi-Labs/AgentTune\#21](https://github.com/Lexsi-Labs/AgentTune/pull/21): fix: result\_match\_reward reads folded tool results and accepts reordered columns
-- **2026-11-29 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/702d999b5aa14a9a1b0d88117fa4ccac986f97de): data(observations): daily measurements 2026-11-30
+- **2026-12-01 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/d9c5a2d1260e949a9db1e5c540b77705ab45aeed): fix(observations): key daily observations by UTC day
+- **2026-11-30 · Commit** · [contextproof-agent](https://github.com/shro-2002/contextproof-agent/commit/f96615f16ae483a1acfacd02c33ef5cbcb3d3c6b): test(trap): first blind Trap Pack run, trap-run-1 \[WP-23\]
 - **2026-11-21 · Commit** · [acceptguard](https://github.com/shro-2002/acceptguard/commit/e93e4f5c122c43559cdad5f33d240d9a8681ea51): fix(verify): drop the quoted-region exemption from the medium check
-- **2026-11-20 · Commit** · [agentdoor](https://github.com/shro-2002/agentdoor/commit/7c4797fa1d256290d608bf00a352d3b32890a4b9): fix: release hardening from the final submission audit
 
-The chart covers Oct 4 – Nov 28, 2026 only; those weeks hold 404 of my 409 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-11-30.
+The chart covers Oct 4 – Nov 28, 2026 only; those weeks hold 466 of my 580 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-01.
 <!-- activity:end -->
 
 ## GitHub statistics
