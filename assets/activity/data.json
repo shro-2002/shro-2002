@@ -2,14 +2,6 @@
  "calendar": {
   "days": [
    {
-    "date": "2026-09-09",
-    "count": 0
-   },
-   {
-    "date": "2026-09-10",
-    "count": 0
-   },
-   {
     "date": "2026-09-11",
     "count": 0
    },
@@ -336,9 +328,17 @@
    {
     "date": "2026-12-01",
     "count": 2
+   },
+   {
+    "date": "2026-12-02",
+    "count": 2
+   },
+   {
+    "date": "2026-12-03",
+    "count": 1
    }
   ],
-  "total": 580
+  "total": 583
  },
  "prs": [
   {
@@ -414,11 +414,11 @@
    "url": "https://github.com/Lexsi-Labs/AgentTune/pull/21"
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "kind": "Commit",
    "repo": "shro-2002/engineering-lab",
-   "title": "fix(observations): key daily observations by UTC day",
-   "url": "https://github.com/shro-2002/engineering-lab/commit/d9c5a2d1260e949a9db1e5c540b77705ab45aeed"
+   "title": "data(observations): daily measurements 2026-12-03",
+   "url": "https://github.com/shro-2002/engineering-lab/commit/8efb2209148129dd51050df422c4740b54078b68"
   },
   {
    "date": "2026-11-30",
@@ -435,5 +435,5 @@
    "url": "https://github.com/shro-2002/acceptguard/commit/e93e4f5c122c43559cdad5f33d240d9a8681ea51"
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-03"
 }
