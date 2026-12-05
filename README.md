@@ -117,17 +117,17 @@ GitHub attributes Engineering Lab’s scheduled observation commits to my accoun
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/activity/activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/activity-dark.svg">
-  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 4 – Nov 28, 2026 (Oct 4: 0, Oct 11: 10, Oct 18: 56, Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112). These weeks hold 466 of the 584 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-12-04." src="assets/activity/activity-light.svg" width="100%">
+  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 11 – Dec 5, 2026 (Oct 11: 10, Oct 18: 56, Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122). These weeks hold 588 of the 590 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-12-05." src="assets/activity/activity-light.svg" width="100%">
 </picture>
 
 **Recently shipping**
 
 - **2026-11-15 · Upstream PR merged** · [Lexsi-Labs/AgentTune\#21](https://github.com/Lexsi-Labs/AgentTune/pull/21): fix: result\_match\_reward reads folded tool results and accepts reordered columns
-- **2026-12-04 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/8ebb6a4fd4bcb0b0cb81dd7fec26d7d4657199b7): data(observations): daily measurements and health report 2026-12-04
-- **2026-11-30 · Commit** · [contextproof-agent](https://github.com/shro-2002/contextproof-agent/commit/f96615f16ae483a1acfacd02c33ef5cbcb3d3c6b): test(trap): first blind Trap Pack run, trap-run-1 \[WP-23\]
-- **2026-11-21 · Commit** · [acceptguard](https://github.com/shro-2002/acceptguard/commit/e93e4f5c122c43559cdad5f33d240d9a8681ea51): fix(verify): drop the quoted-region exemption from the medium check
+- **2026-12-05 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/ce3f4fdc3ec11b4b85ac7a4b87f4490d8a2bc316): data(observations): daily measurements 2026-12-05
+- **2026-12-05 · Commit** · [switchsight-visual-task-factory](https://github.com/shro-2002/switchsight-visual-task-factory/commit/68007cb72c3eb975b9d2f9db59510053e28e9ee5): Initial public release of SwitchSight
+- **2026-12-04 · Commit** · [kaggle-engineering-portfolio](https://github.com/shro-2002/kaggle-engineering-portfolio/commit/189f4088f66ee52b1e1a5432ddd39bf8e4098104): Kaggle Notebook \| When Knowledge Expires: Time-Aware RAG \| Version 12
 
-The chart covers Oct 4 – Nov 28, 2026 only; those weeks hold 466 of my 584 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-04.
+The chart covers Oct 11 – Dec 5, 2026 only; those weeks hold 588 of my 590 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-05.
 <!-- activity:end -->
 
 ## GitHub statistics
