@@ -117,17 +117,17 @@ GitHub attributes Engineering Lab’s scheduled observation commits to my accoun
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/activity/activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/activity-dark.svg">
-  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 11 – Dec 5, 2026 (Oct 11: 10, Oct 18: 56, Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122). These weeks hold 588 of the 594 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-12-09." src="assets/activity/activity-light.svg" width="100%">
+  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 11 – Dec 5, 2026 (Oct 11: 10, Oct 18: 56, Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122). These weeks hold 588 of the 595 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-12-10." src="assets/activity/activity-light.svg" width="100%">
 </picture>
 
 **Recently shipping**
 
 - **2026-11-15 · Upstream PR merged** · [Lexsi-Labs/AgentTune\#21](https://github.com/Lexsi-Labs/AgentTune/pull/21): fix: result\_match\_reward reads folded tool results and accepts reordered columns
-- **2026-12-09 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/15a076d4e1b9ee129f3c6c6dc878de28addc4afc): data(observations): daily measurements 2026-12-09
+- **2026-12-10 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/7bbc74dd807ad8a6015f66d396fc361f1af4ed31): data(observations): daily measurements 2026-12-10
 - **2026-12-05 · Commit** · [switchsight-visual-task-factory](https://github.com/shro-2002/switchsight-visual-task-factory/commit/68007cb72c3eb975b9d2f9db59510053e28e9ee5): Initial public release of SwitchSight
 - **2026-12-04 · Commit** · [kaggle-engineering-portfolio](https://github.com/shro-2002/kaggle-engineering-portfolio/commit/189f4088f66ee52b1e1a5432ddd39bf8e4098104): Kaggle Notebook \| When Knowledge Expires: Time-Aware RAG \| Version 12
 
-The chart covers Oct 11 – Dec 5, 2026 only; those weeks hold 588 of my 594 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-09.
+The chart covers Oct 11 – Dec 5, 2026 only; those weeks hold 588 of my 595 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-10.
 <!-- activity:end -->
 
 ## GitHub statistics
