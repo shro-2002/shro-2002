@@ -117,17 +117,17 @@ GitHub attributes Engineering Lab’s scheduled observation commits to my accoun
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/activity/activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/activity-dark.svg">
-  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 25 – Dec 19, 2026 (Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122, Dec 6: 7, Dec 13: 82). These weeks hold 611 of the 680 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-12-20." src="assets/activity/activity-light.svg" width="100%">
+  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 25 – Dec 19, 2026 (Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122, Dec 6: 7, Dec 13: 82). These weeks hold 611 of the 684 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-12-21." src="assets/activity/activity-light.svg" width="100%">
 </picture>
 
 **Recently shipping**
 
 - **2026-11-15 · Upstream PR merged** · [Lexsi-Labs/AgentTune\#21](https://github.com/Lexsi-Labs/AgentTune/pull/21): fix: result\_match\_reward reads folded tool results and accepts reordered columns
-- **2026-12-20 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/a8655a6cbb2b77d6f3dd1ea2191df9fcdfdbabdc): data(observations): daily measurements 2026-12-20
+- **2026-12-21 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/126262455c783512a65f66b7c3e16a3528c5efe5): data(observations): daily measurements 2026-12-21
 - **2026-12-19 · Release** · [dependency-divergence-tracer](https://github.com/shro-2002/dependency-divergence-tracer/releases/tag/v0.1.1): Dependency Divergence Tracer v0.1.1
 - **2026-12-15 · Commit** · [agentrule-auditor-4b](https://github.com/shro-2002/agentrule-auditor-4b/commit/ca5327310c12f096816189fad2c5bb36924ab5a3): feat: initial public release of AgentRule-Auditor-4B (V1)
 
-The chart covers Oct 25 – Dec 19, 2026 only; those weeks hold 611 of my 680 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-20.
+The chart covers Oct 25 – Dec 19, 2026 only; those weeks hold 611 of my 684 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-21.
 <!-- activity:end -->
 
 ## GitHub statistics
