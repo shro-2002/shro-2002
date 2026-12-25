@@ -2,10 +2,6 @@
  "calendar": {
   "days": [
    {
-    "date": "2026-10-02",
-    "count": 0
-   },
-   {
     "date": "2026-10-03",
     "count": 0
    },
@@ -336,9 +332,13 @@
    {
     "date": "2026-12-24",
     "count": 1
+   },
+   {
+    "date": "2026-12-25",
+    "count": 3
    }
   ],
-  "total": 692
+  "total": 695
  },
  "prs": [
   {
@@ -414,11 +414,11 @@
    "url": "https://github.com/Lexsi-Labs/AgentTune/pull/21"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "kind": "Commit",
    "repo": "shro-2002/engineering-lab",
-   "title": "data(observations): daily measurements 2026-12-24",
-   "url": "https://github.com/shro-2002/engineering-lab/commit/2db87fe561617365475884e1d58c52d75fb5e998"
+   "title": "data(observations): daily measurements 2026-12-25",
+   "url": "https://github.com/shro-2002/engineering-lab/commit/db98cb3543db1dba946be798f6450deccf6ecbd9"
   },
   {
    "date": "2026-12-21",
@@ -435,5 +435,5 @@
    "url": "https://github.com/shro-2002/dependency-divergence-tracer/releases/tag/v0.1.1"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

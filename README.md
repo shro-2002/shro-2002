@@ -117,17 +117,17 @@ GitHub attributes Engineering Lab’s scheduled observation commits to my accoun
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/activity/activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/activity-dark.svg">
-  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 25 – Dec 19, 2026 (Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122, Dec 6: 7, Dec 13: 82). These weeks hold 611 of the 692 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-12-24." src="assets/activity/activity-light.svg" width="100%">
+  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Oct 25 – Dec 19, 2026 (Oct 25: 65, Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122, Dec 6: 7, Dec 13: 82). These weeks hold 611 of the 695 public contributions in the last 12 months. 9 pull requests merged in 12 months, 1 upstream. Data as of 2026-12-25." src="assets/activity/activity-light.svg" width="100%">
 </picture>
 
 **Recently shipping**
 
 - **2026-11-15 · Upstream PR merged** · [Lexsi-Labs/AgentTune\#21](https://github.com/Lexsi-Labs/AgentTune/pull/21): fix: result\_match\_reward reads folded tool results and accepts reordered columns
-- **2026-12-24 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/2db87fe561617365475884e1d58c52d75fb5e998): data(observations): daily measurements 2026-12-24
+- **2026-12-25 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/db98cb3543db1dba946be798f6450deccf6ecbd9): data(observations): daily measurements 2026-12-25
 - **2026-12-21 · Commit** · [calibtrace](https://github.com/shro-2002/calibtrace/commit/8bfc156e031cc26b4bee83471505673024d7624c): Release CalibTrace — evidence-aware calibration impact analysis and Jira remediation
 - **2026-12-19 · Release** · [dependency-divergence-tracer](https://github.com/shro-2002/dependency-divergence-tracer/releases/tag/v0.1.1): Dependency Divergence Tracer v0.1.1
 
-The chart covers Oct 25 – Dec 19, 2026 only; those weeks hold 611 of my 692 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-24.
+The chart covers Oct 25 – Dec 19, 2026 only; those weeks hold 611 of my 695 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-25.
 <!-- activity:end -->
 
 ## GitHub statistics
