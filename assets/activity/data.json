@@ -2,10 +2,6 @@
  "calendar": {
   "days": [
    {
-    "date": "2026-10-04",
-    "count": 0
-   },
-   {
     "date": "2026-10-05",
     "count": 0
    },
@@ -335,10 +331,14 @@
    },
    {
     "date": "2026-12-26",
-    "count": 1
+    "count": 5
+   },
+   {
+    "date": "2026-12-27",
+    "count": 6
    }
   ],
-  "total": 696
+  "total": 706
  },
  "prs": [
   {
@@ -414,11 +414,18 @@
    "url": "https://github.com/Lexsi-Labs/AgentTune/pull/21"
   },
   {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "kind": "Commit",
    "repo": "shro-2002/engineering-lab",
-   "title": "data(observations): daily measurements 2026-12-26",
-   "url": "https://github.com/shro-2002/engineering-lab/commit/23cc30880c037966ddea07460274c5a69216815c"
+   "title": "data(observations): daily measurements 2026-12-27",
+   "url": "https://github.com/shro-2002/engineering-lab/commit/2702dff658770a66702466954fa0860e9598aabe"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "Commit",
+   "repo": "shro-2002/countersign-recall",
+   "title": "feat(console): make it clear that the walkthrough is clicked through",
+   "url": "https://github.com/shro-2002/countersign-recall/commit/2cfd242fdec31315f27e16efa7e72b03946a596b"
   },
   {
    "date": "2026-12-21",
@@ -426,14 +433,7 @@
    "repo": "shro-2002/calibtrace",
    "title": "Release CalibTrace — evidence-aware calibration impact analysis and Jira remediation",
    "url": "https://github.com/shro-2002/calibtrace/commit/8bfc156e031cc26b4bee83471505673024d7624c"
-  },
-  {
-   "date": "2026-12-19",
-   "kind": "Release",
-   "repo": "shro-2002/dependency-divergence-tracer",
-   "title": "Dependency Divergence Tracer v0.1.1",
-   "url": "https://github.com/shro-2002/dependency-divergence-tracer/releases/tag/v0.1.1"
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
