@@ -2,10 +2,6 @@
  "calendar": {
   "days": [
    {
-    "date": "2026-10-07",
-    "count": 0
-   },
-   {
     "date": "2026-10-08",
     "count": 0
    },
@@ -335,12 +331,23 @@
    },
    {
     "date": "2026-12-29",
-    "count": 6
+    "count": 8
+   },
+   {
+    "date": "2026-12-30",
+    "count": 4
    }
   ],
-  "total": 713
+  "total": 719
  },
  "prs": [
+  {
+   "repo": "OWASP/DockSec",
+   "number": 578,
+   "title": "fix(ai): list KEV and Fix Now findings first in the AI context",
+   "url": "https://github.com/OWASP/DockSec/pull/578",
+   "date": "2026-12-30"
+  },
   {
    "repo": "OWASP/DockSec",
    "number": 518,
@@ -414,25 +421,18 @@
  ],
  "feed": [
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "kind": "Upstream PR merged",
    "repo": "OWASP/DockSec",
-   "title": "fix(ai): attribute compose findings to their service (#516)",
-   "url": "https://github.com/OWASP/DockSec/pull/518"
+   "title": "fix(ai): list KEV and Fix Now findings first in the AI context",
+   "url": "https://github.com/OWASP/DockSec/pull/578"
   },
   {
-   "date": "2026-11-15",
-   "kind": "Upstream PR merged",
-   "repo": "Lexsi-Labs/AgentTune",
-   "title": "fix: result_match_reward reads folded tool results and accepts reordered columns",
-   "url": "https://github.com/Lexsi-Labs/AgentTune/pull/21"
-  },
-  {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "kind": "Commit",
    "repo": "shro-2002/engineering-lab",
-   "title": "data(observations): daily measurements 2026-12-29",
-   "url": "https://github.com/shro-2002/engineering-lab/commit/bf42a37a27cac34d5e7a99e43dbc6bb278a51ce1"
+   "title": "data(observations): daily measurements and health report 2026-12-30",
+   "url": "https://github.com/shro-2002/engineering-lab/commit/cf3fecbbb1111b373c3a50bcfc1dc9f185f3575d"
   },
   {
    "date": "2026-12-26",
@@ -440,7 +440,14 @@
    "repo": "shro-2002/countersign-recall",
    "title": "feat(console): make it clear that the walkthrough is clicked through",
    "url": "https://github.com/shro-2002/countersign-recall/commit/2cfd242fdec31315f27e16efa7e72b03946a596b"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "Commit",
+   "repo": "shro-2002/calibtrace",
+   "title": "Release CalibTrace — evidence-aware calibration impact analysis and Jira remediation",
+   "url": "https://github.com/shro-2002/calibtrace/commit/8bfc156e031cc26b4bee83471505673024d7624c"
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
