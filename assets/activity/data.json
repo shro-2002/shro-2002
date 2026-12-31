@@ -2,10 +2,6 @@
  "calendar": {
   "days": [
    {
-    "date": "2026-10-08",
-    "count": 0
-   },
-   {
     "date": "2026-10-09",
     "count": 0
    },
@@ -335,12 +331,44 @@
    },
    {
     "date": "2026-12-30",
-    "count": 4
+    "count": 13
+   },
+   {
+    "date": "2026-12-31",
+    "count": 29
    }
   ],
-  "total": 719
+  "total": 757
  },
  "prs": [
+  {
+   "repo": "agentarea/agentarea",
+   "number": 1386,
+   "title": "fix(runs): do not execute a tool call whose arguments are not a JSON object",
+   "url": "https://github.com/agentarea/agentarea/pull/1386",
+   "date": "2026-12-31"
+  },
+  {
+   "repo": "OWASP/DockSec",
+   "number": 645,
+   "title": "fix(ai): fail the AI pass when the model did not finish its reply",
+   "url": "https://github.com/OWASP/DockSec/pull/645",
+   "date": "2026-12-30"
+  },
+  {
+   "repo": "OWASP/DockSec",
+   "number": 613,
+   "title": "fix(llm): honor configured Gemini retry count",
+   "url": "https://github.com/OWASP/DockSec/pull/613",
+   "date": "2026-12-30"
+  },
+  {
+   "repo": "OWASP/DockSec",
+   "number": 604,
+   "title": "test(llm): verify Ollama timeout behavior and document it",
+   "url": "https://github.com/OWASP/DockSec/pull/604",
+   "date": "2026-12-30"
+  },
   {
    "repo": "OWASP/DockSec",
    "number": 578,
@@ -421,18 +449,25 @@
  ],
  "feed": [
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "kind": "Upstream PR merged",
-   "repo": "OWASP/DockSec",
-   "title": "fix(ai): list KEV and Fix Now findings first in the AI context",
-   "url": "https://github.com/OWASP/DockSec/pull/578"
+   "repo": "agentarea/agentarea",
+   "title": "fix(runs): do not execute a tool call whose arguments are not a JSON object",
+   "url": "https://github.com/agentarea/agentarea/pull/1386"
   },
   {
    "date": "2026-12-30",
+   "kind": "Upstream PR merged",
+   "repo": "OWASP/DockSec",
+   "title": "fix(ai): fail the AI pass when the model did not finish its reply",
+   "url": "https://github.com/OWASP/DockSec/pull/645"
+  },
+  {
+   "date": "2026-12-31",
    "kind": "Commit",
    "repo": "shro-2002/engineering-lab",
-   "title": "data(observations): daily measurements and health report 2026-12-30",
-   "url": "https://github.com/shro-2002/engineering-lab/commit/cf3fecbbb1111b373c3a50bcfc1dc9f185f3575d"
+   "title": "data(observations): daily measurements and health report 2026-12-31",
+   "url": "https://github.com/shro-2002/engineering-lab/commit/b5f196bb5a436a7285d46eb16b96d82dedfcae62"
   },
   {
    "date": "2026-12-26",
@@ -440,14 +475,7 @@
    "repo": "shro-2002/countersign-recall",
    "title": "feat(console): make it clear that the walkthrough is clicked through",
    "url": "https://github.com/shro-2002/countersign-recall/commit/2cfd242fdec31315f27e16efa7e72b03946a596b"
-  },
-  {
-   "date": "2026-12-21",
-   "kind": "Commit",
-   "repo": "shro-2002/calibtrace",
-   "title": "Release CalibTrace — evidence-aware calibration impact analysis and Jira remediation",
-   "url": "https://github.com/shro-2002/calibtrace/commit/8bfc156e031cc26b4bee83471505673024d7624c"
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

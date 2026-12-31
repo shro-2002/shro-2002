@@ -117,17 +117,17 @@ GitHub attributes Engineering Lab’s scheduled observation commits to my accoun
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/activity/activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/activity-dark.svg">
-  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Nov 1 – Dec 26, 2026 (Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122, Dec 6: 7, Dec 13: 82, Dec 20: 21). These weeks hold 567 of the 719 public contributions in the last 12 months. 11 pull requests merged in 12 months, 3 upstream. Data as of 2026-12-30." src="assets/activity/activity-light.svg" width="100%">
+  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Nov 1 – Dec 26, 2026 (Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122, Dec 6: 7, Dec 13: 82, Dec 20: 21). These weeks hold 567 of the 757 public contributions in the last 12 months. 15 pull requests merged in 12 months, 7 upstream. Data as of 2026-12-31." src="assets/activity/activity-light.svg" width="100%">
 </picture>
 
 **Recently shipping**
 
-- **2026-12-30 · Upstream PR merged** · [OWASP/DockSec\#578](https://github.com/OWASP/DockSec/pull/578): fix(ai): list KEV and Fix Now findings first in the AI context
-- **2026-12-30 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/cf3fecbbb1111b373c3a50bcfc1dc9f185f3575d): data(observations): daily measurements and health report 2026-12-30
+- **2026-12-31 · Upstream PR merged** · [agentarea/agentarea\#1386](https://github.com/agentarea/agentarea/pull/1386): fix(runs): do not execute a tool call whose arguments are not a JSON object
+- **2026-12-30 · Upstream PR merged** · [OWASP/DockSec\#645](https://github.com/OWASP/DockSec/pull/645): fix(ai): fail the AI pass when the model did not finish its reply
+- **2026-12-31 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/b5f196bb5a436a7285d46eb16b96d82dedfcae62): data(observations): daily measurements and health report 2026-12-31
 - **2026-12-26 · Commit** · [countersign-recall](https://github.com/shro-2002/countersign-recall/commit/2cfd242fdec31315f27e16efa7e72b03946a596b): feat(console): make it clear that the walkthrough is clicked through
-- **2026-12-21 · Commit** · [calibtrace](https://github.com/shro-2002/calibtrace/commit/8bfc156e031cc26b4bee83471505673024d7624c): Release CalibTrace — evidence-aware calibration impact analysis and Jira remediation
 
-The chart covers Nov 1 – Dec 26, 2026 only; those weeks hold 567 of my 719 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-30.
+The chart covers Nov 1 – Dec 26, 2026 only; those weeks hold 567 of my 757 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2026-12-31.
 <!-- activity:end -->
 
 ## GitHub statistics
