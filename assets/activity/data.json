@@ -2,10 +2,6 @@
  "calendar": {
   "days": [
    {
-    "date": "2026-10-09",
-    "count": 0
-   },
-   {
     "date": "2026-10-10",
     "count": 0
    },
@@ -335,12 +331,23 @@
    },
    {
     "date": "2026-12-31",
-    "count": 29
+    "count": 38
+   },
+   {
+    "date": "2027-01-01",
+    "count": 2
    }
   ],
-  "total": 757
+  "total": 768
  },
  "prs": [
+  {
+   "repo": "PrefectHQ/fastmcp",
+   "number": 8170,
+   "title": "Mark server spans as errors when a tool returns an error result",
+   "url": "https://github.com/PrefectHQ/fastmcp/pull/8170",
+   "date": "2027-01-01"
+  },
   {
    "repo": "agentarea/agentarea",
    "number": 1386,
@@ -449,6 +456,13 @@
  ],
  "feed": [
   {
+   "date": "2027-01-01",
+   "kind": "Upstream PR merged",
+   "repo": "PrefectHQ/fastmcp",
+   "title": "Mark server spans as errors when a tool returns an error result",
+   "url": "https://github.com/PrefectHQ/fastmcp/pull/8170"
+  },
+  {
    "date": "2026-12-31",
    "kind": "Upstream PR merged",
    "repo": "agentarea/agentarea",
@@ -456,18 +470,11 @@
    "url": "https://github.com/agentarea/agentarea/pull/1386"
   },
   {
-   "date": "2026-12-30",
-   "kind": "Upstream PR merged",
-   "repo": "OWASP/DockSec",
-   "title": "fix(ai): fail the AI pass when the model did not finish its reply",
-   "url": "https://github.com/OWASP/DockSec/pull/645"
-  },
-  {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "kind": "Commit",
    "repo": "shro-2002/engineering-lab",
-   "title": "data(observations): daily measurements and health report 2026-12-31",
-   "url": "https://github.com/shro-2002/engineering-lab/commit/b5f196bb5a436a7285d46eb16b96d82dedfcae62"
+   "title": "data(observations): daily measurements 2027-01-01",
+   "url": "https://github.com/shro-2002/engineering-lab/commit/e440a136c07509e166e058b26ba4e4b5dbd07e4c"
   },
   {
    "date": "2026-12-26",
@@ -477,5 +484,5 @@
    "url": "https://github.com/shro-2002/countersign-recall/commit/2cfd242fdec31315f27e16efa7e72b03946a596b"
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
