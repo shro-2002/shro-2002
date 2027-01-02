@@ -2,10 +2,6 @@
  "calendar": {
   "days": [
    {
-    "date": "2026-10-10",
-    "count": 0
-   },
-   {
     "date": "2026-10-11",
     "count": 0
    },
@@ -335,12 +331,23 @@
    },
    {
     "date": "2027-01-01",
-    "count": 2
+    "count": 4
+   },
+   {
+    "date": "2027-01-02",
+    "count": 3
    }
   ],
-  "total": 768
+  "total": 773
  },
  "prs": [
+  {
+   "repo": "mahdi-salmanzade/MCP-Dubai",
+   "number": 22,
+   "title": "fix(al_adhan): reject unsupported prayer method and school values",
+   "url": "https://github.com/mahdi-salmanzade/MCP-Dubai/pull/22",
+   "date": "2027-01-02"
+  },
   {
    "repo": "PrefectHQ/fastmcp",
    "number": 8170,
@@ -456,6 +463,13 @@
  ],
  "feed": [
   {
+   "date": "2027-01-02",
+   "kind": "Upstream PR merged",
+   "repo": "mahdi-salmanzade/MCP-Dubai",
+   "title": "fix(al_adhan): reject unsupported prayer method and school values",
+   "url": "https://github.com/mahdi-salmanzade/MCP-Dubai/pull/22"
+  },
+  {
    "date": "2027-01-01",
    "kind": "Upstream PR merged",
    "repo": "PrefectHQ/fastmcp",
@@ -463,18 +477,11 @@
    "url": "https://github.com/PrefectHQ/fastmcp/pull/8170"
   },
   {
-   "date": "2026-12-31",
-   "kind": "Upstream PR merged",
-   "repo": "agentarea/agentarea",
-   "title": "fix(runs): do not execute a tool call whose arguments are not a JSON object",
-   "url": "https://github.com/agentarea/agentarea/pull/1386"
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "kind": "Commit",
    "repo": "shro-2002/engineering-lab",
-   "title": "data(observations): daily measurements 2027-01-01",
-   "url": "https://github.com/shro-2002/engineering-lab/commit/e440a136c07509e166e058b26ba4e4b5dbd07e4c"
+   "title": "data(observations): daily measurements 2027-01-02",
+   "url": "https://github.com/shro-2002/engineering-lab/commit/3d40deadd2b79bbacd08fab6decfda5062fb1033"
   },
   {
    "date": "2026-12-26",
@@ -484,5 +491,5 @@
    "url": "https://github.com/shro-2002/countersign-recall/commit/2cfd242fdec31315f27e16efa7e72b03946a596b"
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }

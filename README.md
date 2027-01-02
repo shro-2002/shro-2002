@@ -117,17 +117,17 @@ GitHub attributes Engineering Lab’s scheduled observation commits to my accoun
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-mobile-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/activity/activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/activity-dark.svg">
-  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Nov 1 – Dec 26, 2026 (Nov 1: 17, Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122, Dec 6: 7, Dec 13: 82, Dec 20: 21). These weeks hold 567 of the 768 public contributions in the last 12 months. 16 pull requests merged in 12 months, 8 upstream. Data as of 2027-01-01." src="assets/activity/activity-light.svg" width="100%">
+  <img alt="Weekly public GitHub contributions for the last 8 complete weeks, Nov 8 – Jan 2, 2027 (Nov 8: 71, Nov 15: 135, Nov 22: 112, Nov 29: 122, Dec 6: 7, Dec 13: 82, Dec 20: 21, Dec 27: 73). These weeks hold 623 of the 773 public contributions in the last 12 months. 17 pull requests merged in 12 months, 9 upstream. Data as of 2027-01-02." src="assets/activity/activity-light.svg" width="100%">
 </picture>
 
 **Recently shipping**
 
+- **2027-01-02 · Upstream PR merged** · [mahdi-salmanzade/MCP-Dubai\#22](https://github.com/mahdi-salmanzade/MCP-Dubai/pull/22): fix(al\_adhan): reject unsupported prayer method and school values
 - **2027-01-01 · Upstream PR merged** · [PrefectHQ/fastmcp\#8170](https://github.com/PrefectHQ/fastmcp/pull/8170): Mark server spans as errors when a tool returns an error result
-- **2026-12-31 · Upstream PR merged** · [agentarea/agentarea\#1386](https://github.com/agentarea/agentarea/pull/1386): fix(runs): do not execute a tool call whose arguments are not a JSON object
-- **2027-01-01 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/e440a136c07509e166e058b26ba4e4b5dbd07e4c): data(observations): daily measurements 2027-01-01
+- **2027-01-02 · Commit** · [engineering-lab](https://github.com/shro-2002/engineering-lab/commit/3d40deadd2b79bbacd08fab6decfda5062fb1033): data(observations): daily measurements 2027-01-02
 - **2026-12-26 · Commit** · [countersign-recall](https://github.com/shro-2002/countersign-recall/commit/2cfd242fdec31315f27e16efa7e72b03946a596b): feat(console): make it clear that the walkthrough is clicked through
 
-The chart covers Nov 1 – Dec 26, 2026 only; those weeks hold 567 of my 768 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2027-01-01.
+The chart covers Nov 8 – Jan 2, 2027 only; those weeks hold 623 of my 773 public contributions in the last 12 months, and GitHub's own graph under this README shows the full year. Rebuilt daily by the [activity workflow](.github/workflows/activity.yml) from public GitHub data; pull requests to this profile repository, housekeeping commits and bot commits are left out. Data as of 2027-01-02.
 <!-- activity:end -->
 
 ## GitHub statistics
